@@ -1,0 +1,14 @@
+{
+  "agents": {
+    "flashcard_extraction_agent": {
+      "agent_id": "699b24efefd91aca1f09f5e0",
+      "name": "Flashcard Extraction Agent",
+      "has_knowledge_base": true,
+      "rag_id": "699b24d8e12ce1682031674d",
+      "rag_name": "flashforgedocuments9hfm",
+      "file_output": true,
+      "voice_config": null,
+      "image_output_config": null
+    }
+  }
+}

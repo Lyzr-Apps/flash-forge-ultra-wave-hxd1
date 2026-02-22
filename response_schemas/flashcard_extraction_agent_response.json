@@ -1,0 +1,52 @@
+{
+  "agent_name": "Flashcard Extraction Agent",
+  "agent_id": "699b24efefd91aca1f09f5e0",
+  "description": "Analyzes uploaded documents via RAG to extract key concepts, definitions, dates, and formulas. Generates atomic flashcards following the Minimum Information Principle, formatted as Q&A or Cloze Deletion. Automatically groups cards by detected topics/chapters. Adjusts card density based on difficulty level. Supports LaTeX formatting for math/science content.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "total_cards": "number",
+    "topics": [
+      {
+        "topic_name": "string",
+        "cards": [
+          {
+            "id": "number",
+            "front": "string",
+            "back": "string",
+            "card_type": "string",
+            "difficulty": "string"
+          }
+        ]
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "total_cards": 0,
+    "topics": [
+      {
+        "topic_name": "Detected topic or chapter name",
+        "cards": [
+          {
+            "id": 0,
+            "front": "Question or cloze prompt",
+            "back": "Answer or complete sentence",
+            "card_type": "QA or Cloze",
+            "difficulty": "Beginner or Expert"
+          }
+        ]
+      }
+    ],
+    "summary": "Brief summary of what was extracted from the document"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

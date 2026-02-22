@@ -1,0 +1,25 @@
+{
+  "agent_name": "Flashcard Extraction Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "file_output": true,
+  "response_schema": {
+    "total_cards": "integer",
+    "topics": [
+      {
+        "topic_name": "string",
+        "cards": [
+          {
+            "id": "integer",
+            "front": "string",
+            "back": "string",
+            "card_type": "string (QA or Cloze)",
+            "difficulty": "string (Beginner or Expert)"
+          }
+        ]
+      }
+    ],
+    "summary": "string"
+  }
+}

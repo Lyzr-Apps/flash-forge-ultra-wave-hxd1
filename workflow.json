@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Document Upload",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "flashcard_agent",
+      "type": "Agent",
+      "label": "Flashcard Extraction Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Generated Flashcards",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "flashcard_agent"
+    },
+    {
+      "source": "flashcard_agent",
+      "target": "output_node"
+    }
+  ]
+}
